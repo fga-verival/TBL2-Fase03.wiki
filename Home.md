@@ -68,10 +68,8 @@ Link para requisições HTTP: https://httpstatusdogs.com/
   - O ambiente de teste deve ter um comandos para rodar os scripts de testes de forma automatizada.
 
 ***
-#### Modelo Entidade-Relacionamento
+#### Modelo Entidade-Relacionamento - User
 ***
-
-**User**:
 
 |Atributo|Tipo|Característica|Descrição|
 |--------|----|--------------|---------|
@@ -80,10 +78,7 @@ Link para requisições HTTP: https://httpstatusdogs.com/
 |institution|string|opcional|Universidade ou Escola que o usuário está inserido|
 |course|string|opcional|Curso da universidade ou período escolar|
 |photo|image|opcional|Foto do usuário|
-|is_active|boolean|obrigatório|Verifica se o usuário está ativo no sistema|
-|is_staff|boolean|obrigatório|Verifica se o usuário é super administrador|
 |is_teacher|boolean|obrigatório|Verifica se o usuário é professor ou aluno|
-|last_login|date|automático|Ultimo momento que o usuário logou|
 |created_at|date|automático|Data de criação da conta|
 |updated_at|date|automático|Data de modificação da informações da conta|
 
