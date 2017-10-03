@@ -58,16 +58,6 @@ Porém para fins didaticos da disciplina ela será quebrado em 5 histórias de u
 
 Link para requisições HTTP: https://httpstatusdogs.com/
 
-#### [US16] Eu como administrador desejo ter uma ferrameta de análise estática de código.
-
-* Critérios de aceitação:
-
-  - Code style e Unused code (Certificated project)
-  - Code complexity e Churn
-  - Security
-
-**Dica**: Para qualidade de código aconselho observar ferramentas como codacy, e fazer o roteiro definindo as métricas de qualidade que deverão ser utilizadas (definição da métrica, procedimentos de execução, análise de valor aceitavel e indicadores).
-
 #### [US41] Eu como desenvolvedor desejo ter um ambiente de homologação e testes, ambos automatizados
 
 * Critérios de aceitação:
