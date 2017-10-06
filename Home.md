@@ -68,6 +68,8 @@ Link para requisições HTTP: https://httpstatusdogs.com/
   - O ambiente de homologação deve ser uma cópia exata do ambiente de produção.
   - O ambiente de teste deve ter um comandos para rodar os scripts de testes de forma automatizada.
 
+**Dica**: Teste de instalação.
+
 ***
 #### Modelo Entidade-Relacionamento - User
 ***
