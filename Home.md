@@ -49,6 +49,7 @@ Porém para fins didaticos da disciplina ela será quebrado em 5 histórias de u
 * [US03] Eu como usuário desejo deletar minha conta.
 * [US04] Eu como usuário desejo visualizar as minhas informações e a lista de usuários do sistema.
 * [US05] Eu como usuário desejo atualizar minha senha.
+* [US06] Eu como usuário desejo acessar o nome completo do usuário e seu nome curto, além de verificar se ele é professor, aluno ou monitor.
 
 **Dica**: Além do CRUD foque também nas permissões de usuários professor, aluno e monitor e entre usuários, por exemplo, um usuário não pode editar ou deletar informações de outro usuário.
 
