@@ -85,6 +85,8 @@ Link para requisições HTTP: https://httpstatusdogs.com/
 |created_at|date|automático|Data de criação da conta|
 |updated_at|date|automático|Data de modificação da informações da conta|
 
+**Dica**: Não precisa criar todos os fluxos de dados, só validar os obrigatórios com foco maior no email que é único.
+
 ***
 ### Definições para o plano de teste
 ***
