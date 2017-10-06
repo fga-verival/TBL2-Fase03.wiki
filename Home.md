@@ -49,7 +49,7 @@ Porém para fins didaticos da disciplina ela será quebrado em 5 histórias de u
 * [US03] Eu como usuário desejo deletar minha conta.
 * [US04] Eu como usuário desejo visualizar as minhas informações e a lista de usuários do sistema.
 * [US05] Eu como usuário desejo atualizar minha senha.
-* [US06] Eu como usuário desejo acessar o nome completo do usuário e seu nome curto, além de verificar se ele é professor, aluno ou monitor.
+* [US06] Eu como usuário desejo acessar o nome completo do usuário e seu nome curto, além de verificar se ele é professor ou aluno.
 
 **Dica**: Além do CRUD foque também nas permissões de usuários professor, aluno e monitor e entre usuários, por exemplo, um usuário não pode editar ou deletar informações de outro usuário.
 
@@ -144,7 +144,7 @@ Criar um plano de teste respondendo as seguintes perguntas:
     <td>Professor, aluno, usuário, ferramenta, etc...</td>
   </tr>
   <tr>
-    <td>Pré-Condições (Entrada)</td>
+    <td>Pré-Condições</td>
     <td>
       <ul>
         <li>As pré-condições requeridas para a execução dos testes</li>
@@ -153,10 +153,19 @@ Criar um plano de teste respondendo as seguintes perguntas:
     </td>
   </tr>
   <tr>
-    <td>Pós-condições (Saídas)</td>
+    <td>Entradas</td>
     <td>
       <ul>
-        <li>As pós condições esperadas dos testes</li>
+        <li>As entradas requeridas para a execução dos testes</li>
+        <li>...</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Saídas</td>
+    <td>
+      <ul>
+        <li>As saídas esperadas dos testes</li>
         <li>...</li>
       </ul>
     </td>
