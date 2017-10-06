@@ -59,7 +59,7 @@ Porém para fins didaticos da disciplina ela será quebrado em 5 histórias de u
 
 Link para requisições HTTP: https://httpstatusdogs.com/
 
-#### [US41] Eu como desenvolvedor desejo ter um ambiente de homologação e testes, ambos automatizados
+#### [EN01] Eu como desenvolvedor desejo ter um ambiente de homologação e testes, ambos automatizados
 
 * Critérios de aceitação:
 
