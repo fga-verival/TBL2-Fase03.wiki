@@ -47,7 +47,7 @@ Porém para fins didaticos da disciplina ela será quebrado em 5 histórias de u
 * [US01] Eu como usuário desejo me cadastrar no sistema TBL.
 * [US02] Eu como usuário desejo editar minhas informações pessoais.
 * [US03] Eu como usuário desejo deletar minha conta.
-* [US04] Eu como usuário desejo visualizar as minhas informações e a lista de usuários do sistema.
+* [US04] Eu como usuário desejo visualizar as minhas informações.
 * [US05] Eu como usuário desejo atualizar minha senha.
 * [US06] Eu como usuário desejo acessar o nome completo do usuário e seu nome curto, além de verificar se ele é professor ou aluno.
 
