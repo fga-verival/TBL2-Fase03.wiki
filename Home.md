@@ -182,4 +182,4 @@ Criar um plano de teste respondendo as seguintes perguntas:
   </tr>
 </table>
 
-**Observação**: O campo de Status e Defeitos devem ser preenchido somente na execução dos testes.
+**Observação**: O campo de Status e Defeitos devem ser preenchido somente na execução dos testes, para fins didáticos insira OK no Status e N/A nos Defeitos.
