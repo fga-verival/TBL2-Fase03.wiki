@@ -144,7 +144,7 @@ Criar um plano de teste respondendo as seguintes perguntas:
     <td>Professor, aluno, usuário, ferramenta, etc...</td>
   </tr>
   <tr>
-    <td>Pré-Condições</td>
+    <td>Pré-Condições (Entrada)</td>
     <td>
       <ul>
         <li>As pré-condições requeridas para a execução dos testes</li>
