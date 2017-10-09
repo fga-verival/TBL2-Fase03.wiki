@@ -101,7 +101,7 @@ Criar um plano de teste respondendo as seguintes perguntas:
 
 * Defina quais os métodos, técnicas e ferramentas usadas nos testes? Caixa preta, Caixa branca, Particionamento de equivalência e Análise de valor limite.
 
-* Defina quais testes serão customizados e quais serão feitos manualmente?
+* Defina quais testes serão automatizados e quais serão feitos manualmente?
 
 * Defina quais serão os ambientes onde os testes deverão ser feitos? Desenvolvimento, Teste, Homologação e produção
 
